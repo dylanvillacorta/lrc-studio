@@ -213,18 +213,18 @@ Un worktree por tarea independiente. Implementación y QA comparten worktree: nu
 
 | Fase | `--model` | `--effort` |
 | :--- | :--- | :--- |
-| Scaffolding, maquetado, tipos, docs, commits | `gemini-4-hydrogen-low` | `low` |
-| Lógica de negocio, transacciones, refactor | `gemini-4-hydrogen-medium` | `medium` |
-| QA: tests, casos borde, corrección in situ | `gemini-4-hydrogen-high` | `high` |
-| Planificación delegada (si aplica) | `gemini-4-hydrogen-high` | `high` |
-| Planificación o diagnóstico complejo | `gemini-4-hydrogen-xhigh` | `xhigh` |
+| Scaffolding, maquetado, tipos, docs, commits | `gemini-helium-low` | `low` |
+| Lógica de negocio, transacciones, refactor | `gemini-helium-medium` | `medium` |
+| QA: tests, casos borde, corrección in situ | `gemini-helium-high` | `high` |
+| Planificación delegada (si aplica) | `gemini-helium-high` | `high` |
+| Planificación o diagnóstico complejo | `gemini-helium-xhigh` | `xhigh` |
 
 ### Fallback por cuota y Puerta de cuota (G2)
 
 Tras cada fase, leer la terminal. Si aparece `Individual quota reached`, relanzar **la misma fase, mismo prompt, mismo
 worktree** con el siguiente modelo:
 
-1. Gemini 4 Hydrogen según la tabla de modelos.
+1. Gemini Helium según la tabla de modelos.
 2. Dentro de Antigravity: `claude-sonnet-5-5-low` o `claude-opus-5-5-low` (planificación: también `-medium`).
 3. Subagentes propios del Coordinador → **Puerta de cuota (G2)** (§2): detenerse y pedir aprobación explícita al
    usuario antes de usarlos. Volver a Antigravity cuando se renueve la cuota.

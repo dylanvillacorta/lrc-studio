@@ -1,9 +1,9 @@
 # Backlog del Sprint — LRC Studio
 
 Modelos sugeridos según `AGENTS.md` §4:
-- **low:** `gemini-4-hydrogen-low` (scaffolding, maquetado, tipos, docs).
-- **medium:** `gemini-4-hydrogen-medium` (lógica de negocio, transacciones, refactor).
-- **high:** `gemini-4-hydrogen-high` (QA, tests, casos borde).
+- **low:** `gemini-helium-low` (scaffolding, maquetado, tipos, docs).
+- **medium:** `gemini-helium-medium` (lógica de negocio, transacciones, refactor).
+- **high:** `gemini-helium-high` (QA, tests, casos borde).
 
 | ID | Tarea | Depende de | Modelo | Paralelo | Criterio de aceptación |
 | :--- | :--- | :--- | :--- | :--- | :--- |
