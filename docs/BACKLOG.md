@@ -1,6 +1,6 @@
 # Backlog del Sprint — LRC Studio
 
-Modelos sugeridos según `AGENTS.md` §4:
+Modelos sugeridos según las reglas globales de `agent-rules` (`~/.claude/CLAUDE.md` y `~/.gemini/GEMINI.md`):
 - **low:** `gemini-helium-low` (scaffolding, maquetado, tipos, docs).
 - **medium:** `gemini-helium-medium` (lógica de negocio, transacciones, refactor).
 - **high:** `gemini-helium-high` (QA, tests, casos borde).
